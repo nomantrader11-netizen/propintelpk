@@ -1,0 +1,3 @@
+module.exports=[23953,a=>{"use strict";var b=a.i(87924);a.s(["default",0,function({error:a,reset:c}){return(0,b.jsx)("main",{className:"grid min-h-[70dvh] place-items-center p-6 text-center",children:(0,b.jsxs)("div",{children:[(0,b.jsx)("h1",{className:"font-display text-[30px]",children:"This page could not be shown"}),(0,b.jsxs)("p",{className:"mt-2 max-w-md text-ink-2",children:["Try again. If it keeps happening, check that the database is running and look in the server log",a.digest?` for code ${a.digest}`:"","."]}),(0,b.jsx)("button",{onClick:c,className:"mt-5 inline-flex h-10 items-center rounded-md bg-navy-900 px-4 font-medium text-white hover:bg-navy-800",children:"Try again"})]})})}])}];
+
+//# sourceMappingURL=src_app_error_tsx_0ac07bj196djj._.js.map
