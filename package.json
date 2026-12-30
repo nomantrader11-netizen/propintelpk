@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "private": true,
   "scripts": {
-    "start": "node local/migrate.mjs && HOSTNAME=0.0.0.0 node server.js"
+    "start": "node local/wait-for-db.mjs && node local/migrate.mjs && HOSTNAME=0.0.0.0 node server.js"
   },
   "dependencies": {
     "@prisma/client": "7.10.1",
